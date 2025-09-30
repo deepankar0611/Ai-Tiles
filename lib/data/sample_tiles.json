@@ -1,0 +1,168 @@
+{
+  "tiles": [
+    {
+      "id": "marble_white",
+      "name": "White Marble",
+      "category": "Marble",
+      "description": "Classic white marble with subtle veining",
+      "size": "12x12 inches",
+      "price": "$8.99/sq ft",
+      "color": "#F8F8F8",
+      "texture": "marble",
+      "imageUrl": "assets/sample_tiles/marble_white.jpg"
+    },
+    {
+      "id": "marble_gray",
+      "name": "Gray Marble",
+      "category": "Marble",
+      "description": "Elegant gray marble with natural patterns",
+      "size": "12x12 inches",
+      "price": "$9.99/sq ft",
+      "color": "#E0E0E0",
+      "texture": "marble",
+      "imageUrl": "assets/sample_tiles/marble_gray.jpg"
+    },
+    {
+      "id": "ceramic_white",
+      "name": "White Ceramic",
+      "category": "Ceramic",
+      "description": "Clean white ceramic tile, perfect for any space",
+      "size": "12x12 inches",
+      "price": "$3.99/sq ft",
+      "color": "#FFFFFF",
+      "texture": "ceramic",
+      "imageUrl": "assets/sample_tiles/ceramic_white.jpg"
+    },
+    {
+      "id": "ceramic_black",
+      "name": "Black Ceramic",
+      "category": "Ceramic",
+      "description": "Sleek black ceramic tile for modern designs",
+      "size": "12x12 inches",
+      "price": "$4.99/sq ft",
+      "color": "#2C2C2C",
+      "texture": "ceramic",
+      "imageUrl": "assets/sample_tiles/ceramic_black.jpg"
+    },
+    {
+      "id": "wood_oak",
+      "name": "Oak Wood Look",
+      "category": "Wood Look",
+      "description": "Realistic oak wood pattern ceramic tile",
+      "size": "6x24 inches",
+      "price": "$5.99/sq ft",
+      "color": "#D2B48C",
+      "texture": "wood",
+      "imageUrl": "assets/sample_tiles/wood_oak.jpg"
+    },
+    {
+      "id": "wood_walnut",
+      "name": "Walnut Wood Look",
+      "category": "Wood Look",
+      "description": "Rich walnut wood pattern ceramic tile",
+      "size": "6x24 inches",
+      "price": "$6.99/sq ft",
+      "color": "#8B4513",
+      "texture": "wood",
+      "imageUrl": "assets/sample_tiles/wood_walnut.jpg"
+    },
+    {
+      "id": "stone_travertine",
+      "name": "Travertine Stone",
+      "category": "Natural Stone",
+      "description": "Natural travertine with unique texture",
+      "size": "12x12 inches",
+      "price": "$12.99/sq ft",
+      "color": "#F5F5DC",
+      "texture": "stone",
+      "imageUrl": "assets/sample_tiles/stone_travertine.jpg"
+    },
+    {
+      "id": "stone_slate",
+      "name": "Slate Stone",
+      "category": "Natural Stone",
+      "description": "Durable slate stone with natural variations",
+      "size": "12x12 inches",
+      "price": "$11.99/sq ft",
+      "color": "#708090",
+      "texture": "stone",
+      "imageUrl": "assets/sample_tiles/stone_slate.jpg"
+    },
+    {
+      "id": "glass_blue",
+      "name": "Blue Glass Mosaic",
+      "category": "Glass",
+      "description": "Beautiful blue glass mosaic tiles",
+      "size": "1x1 inches",
+      "price": "$15.99/sq ft",
+      "color": "#4169E1",
+      "texture": "glass",
+      "imageUrl": "assets/sample_tiles/glass_blue.jpg"
+    },
+    {
+      "id": "glass_clear",
+      "name": "Clear Glass Mosaic",
+      "category": "Glass",
+      "description": "Crystal clear glass mosaic tiles",
+      "size": "1x1 inches",
+      "price": "$14.99/sq ft",
+      "color": "#F0F8FF",
+      "texture": "glass",
+      "imageUrl": "assets/sample_tiles/glass_clear.jpg"
+    },
+    {
+      "id": "porcelain_gray",
+      "name": "Gray Porcelain",
+      "category": "Porcelain",
+      "description": "High-quality gray porcelain tile",
+      "size": "12x12 inches",
+      "price": "$7.99/sq ft",
+      "color": "#A9A9A9",
+      "texture": "porcelain",
+      "imageUrl": "assets/sample_tiles/porcelain_gray.jpg"
+    },
+    {
+      "id": "porcelain_white",
+      "name": "White Porcelain",
+      "category": "Porcelain",
+      "description": "Premium white porcelain tile",
+      "size": "12x12 inches",
+      "price": "$6.99/sq ft",
+      "color": "#FDFDFD",
+      "texture": "porcelain",
+      "imageUrl": "assets/sample_tiles/porcelain_white.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "marble",
+      "name": "Marble",
+      "icon": "diamond"
+    },
+    {
+      "id": "ceramic",
+      "name": "Ceramic",
+      "icon": "square"
+    },
+    {
+      "id": "wood_look",
+      "name": "Wood Look",
+      "icon": "tree"
+    },
+    {
+      "id": "natural_stone",
+      "name": "Natural Stone",
+      "icon": "mountain"
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "icon": "circle"
+    },
+    {
+      "id": "porcelain",
+      "name": "Porcelain",
+      "icon": "hexagon"
+    }
+  ]
+}
